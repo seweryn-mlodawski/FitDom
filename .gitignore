@@ -1,0 +1,28 @@
+# Gradle / Android build outputs
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+app/build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.jks
+*.keystore
+gradle/wrapper/gradle-wrapper.jar.tmp
+
+# Kotlin / Java
+*.hprof
+*.class
+
+# Secrets / local env
+*.env
+local.properties
+
+# Temporary screenshots / logs
+tmp/
+*.log
