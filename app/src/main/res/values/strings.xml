@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FitDom</string>
+    <string name="nav_today">Dziś</string>
+    <string name="nav_plans">Plany</string>
+    <string name="nav_library">Biblioteka</string>
+    <string name="nav_progress">Postępy</string>
+    <string name="nav_profile">Profil</string>
+</resources>

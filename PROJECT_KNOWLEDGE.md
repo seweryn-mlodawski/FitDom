@@ -18,6 +18,7 @@ Natywna aplikacja Android (Kotlin + Jetpack Compose) do ćwiczeń w domu bez spr
 - **Dane lokalne:** Room (KSP) + DataStore Preferences. Pliki startowe w `app/src/main/assets/exercises.json` i `plans.json` (import przy pierwszym starcie).
 - **Zadania w tle / audio:** WorkManager (przypomnienia, `POST_NOTIFICATIONS`), Android `TextToSpeech` (Locale `pl-PL` z fallbackiem).
 - **Grafiki ćwiczeń:** `res/drawable-nodpi/ex_<id>_a.webp` / `_b.webp` (2 klatki start/koniec, crossfade co ~1 s) z bezpiecznym fallbackiem na rysowany placeholder, gdy plik jeszcze nie istnieje.
+- **Lokalizacja projektu:** `D:\ANTYGRAVITY_PROJECTS\FitDom` (przeniesiony z `Apka do cwiczeń` z powodu znaku nie-ASCII `ń` blokującego AGP).
 - **Środowisko deweloperskie:** Windows, Google Antigravity IDE, Android SDK w `%LOCALAPPDATA%\Android\Sdk`, JDK/JBR z Android Studio (`C:\Program Files\Android\Android Studio\jbr`).
 - **Wersjonowanie:** Git (docelowo GitHub — repozytorium do podpięcia po utworzeniu przez użytkownika).
 
@@ -46,7 +47,7 @@ Natywna aplikacja Android (Kotlin + Jetpack Compose) do ćwiczeń w domu bez spr
 
 ## Rozwiązane Problemy & Receptury
 - **`java` nie jest w PATH:** w sesji PowerShell przed uruchomieniem Gradle ustawiać `$env:JAVA_HOME = "C:\Program Files\Android\Android Studio\jbr"` (lub JDK 17 z `%USERPROFILE%\.gradle\jdks`).
-- **Ścieżka projektu zawiera spację i polski znak (`Apka do cwiczeń`):** obserwować build Gradle/AAPT pod kątem błędów ścieżki.
+- **Ścieżka projektu z polskim znakiem (`Apka do cwiczeń`):** AGP 9.0.1 zgłasza `StopExecutionException: Your project path contains non-ASCII characters`. Projekt przeniesiono do `D:\ANTYGRAVITY_PROJECTS\FitDom` (bez polskich znaków i spacji).
 
 ---
 
