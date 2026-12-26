@@ -38,29 +38,44 @@ Natywna aplikacja Android (Kotlin + Jetpack Compose) do ćwiczeń w domu bez spr
 
 ## Historia Zmian & „Walka z materią”
 
-### [2026-12-26] Inicjalizacja projektu FitDom (Etap 1)
+### [2026-12-26] Budowa pełnego MVP FitDom + pierwsze ilustracje AI (Etapy 1–8)
 - Ustalono wymagania i decyzje z użytkownikiem (grafiki AI 2-klatkowe, poziom początkujący, MVP + lista dodatków, organizacja wzorowana na `Radio_Dell`).
-- Sprawdzono środowisko: Android SDK (`android-36`, `android-36.1`, build-tools `36.0.0`/`36.1.0`/`37.0.0`), JBR Android Studio oraz JDK 17 w cache Gradle.
-- Utworzono dokumentację projektową (`PROJECT_KNOWLEDGE.md`, `.agents/AGENTS.md`, `pytania_doprecyzowujace.md`, `.gitignore`) i lokalne repozytorium Git.
+- Sprawdzono środowisko: Android SDK (`android-36`, `android-36.1`, build-tools `36.0.0`/`36.1.0`/`37.0.0`), JBR Android Studio (OpenJDK 21.0.10), emulator `Pixel_8`.
+- **Przeniesienie projektu:** z powodu błędu AGP `Your project path contains non-ASCII characters` (znak `ń` w `Apka do cwiczeń`) projekt skopiowano z pełną historią Git do `D:\ANTYGRAVITY_PROJECTS\FitDom`.
+- **Etap 2 (commit `2542247`):** szkielet Gradle (AGP 9.0.1, Kotlin 2.3.20 z built-in Kotlin, KSP 2.3.6, Hilt 2.61, Room 2.8.5, Compose BOM 2026.03.01, Navigation Compose 2.9.6, DataStore 1.2.0, WorkManager 2.10.5, Coil 3.2.0), motyw Material 3 (ciemna paleta grafit + limonka), nawigacja dolna 5 zakładek.
+- **Etapy 3–7 (commit `6f69962`):**
+  - Baza Room + schemat JSON (`app/schemas/.../1.json`) + seed 32 ćwiczeń (`assets/exercises.json`) i 3 planów (`assets/plans.json`: „Start: kondycja + brzuch 8 tyg.”, „Aerobiczna 6 Weidera (opcja)”, „Rozciąganie 10 min codziennie”).
+  - Biblioteka ćwiczeń z wyszukiwarką i filtrami + Szczegóły ćwiczenia z 2-klatkową animacją `Crossfade` (i automatycznym fallbackiem na rysowane sylwetki placeholder).
+  - Onboarding (wzrost, waga obecna/docelowa, talia, test sprawności) + Profil i ustawienia (edycja celu, TTS PL z wykrywaniem braku głosu polskiego, dźwięk, codzienne przypomnienia WorkManager z uprawnieniem `POST_NOTIFICATIONS`, wskazówki o deficycie kalorycznym).
+  - Postępy: wykresy liniowe wagi i talii w Compose `Canvas` z linią celu, BMI, prognoza daty celu (`GoalForecast`), rekordy osobiste, testy sprawności, historia sesji.
+  - Plany i kalendarz tygodniowy + ekran Dziś (seria dni / streak, ankieta samopoczucia z trybem lżejszym 70% objętości, szybkie rozciąganie 10 min).
+  - Tryb treningu (timer pracy/przerwy, pauza, pomijanie przerwy, TTS PL, sygnał dźwiękowy `ToneGenerator`, `FLAG_KEEP_SCREEN_ON`, ocena RPE, zapis rekordów i auto-progresji przez `ProgressionEngine`).
+  - Testy jednostkowe `DomainCalculatorsTest` (9/9 przeszło: `ProgressionEngine`, `CalorieEstimator`, `GoalForecast`, `StreakCalculator`).
+- **Etap 8:** wygenerowano 5 kompletnych par ilustracji AI (10 plików w `app/src/main/res/drawable-nodpi/`: `ex_squat_a/b.jpg`, `ex_pushup_knee_a/b.jpg`, `ex_plank_a/b.jpg`, `ex_stretch_cat_cow_a/b.jpg`, `ex_stretch_cobra_a/b.jpg`). W drugiej partii pozostałe ćwiczenia zatrzymał limit zapytań generatora (HTTP 429, reset za ok. 5 h). `assembleDebug` przeszedł w 20 s.
 
 ---
 
 ## Rozwiązane Problemy & Receptury
 - **`java` nie jest w PATH:** w sesji PowerShell przed uruchomieniem Gradle ustawiać `$env:JAVA_HOME = "C:\Program Files\Android\Android Studio\jbr"` (lub JDK 17 z `%USERPROFILE%\.gradle\jdks`).
 - **Ścieżka projektu z polskim znakiem (`Apka do cwiczeń`):** AGP 9.0.1 zgłasza `StopExecutionException: Your project path contains non-ASCII characters`. Projekt przeniesiono do `D:\ANTYGRAVITY_PROJECTS\FitDom` (bez polskich znaków i spacji).
+- **Konflikt wersji AndroidX pod `compileSdk 36` / AGP 9.0.1:** najnowsze wersje `navigation-compose:2.10.2`, `hilt-navigation-compose:1.4.0` i `coil-compose:3.7.0` ciągnęły tranzytywnie `core:1.19.0`, `lifecycle:2.11.0`, `compose.ui:1.13.0` wymagające SDK 37 / AGP 9.1. Przypięcie `navigation-compose:2.9.6`, `hilt-navigation-compose:1.2.0`, `coil:3.2.0`, `datastore:1.2.0`, `work:2.10.5` rozwiązało problem czysto.
+- **AGP 9.0.1 + Kotlin:** AGP 9 ma wbudowaną obsługę Kotlina — nie stosujemy osobnego pluginu `org.jetbrains.kotlin.android`.
+- **Obrazy AI w `drawable-nodpi`:** `ExerciseAnimationView` ładuje zasoby dynamicznie przez `resources.getIdentifier(...)` (działa dla `.jpg`, `.png`, `.webp`) i wymaga obu klatek `A` i `B`, inaczej bezpiecznie pokazuje animowany placeholder wektorowy.
 
 ---
 
 ## 📌 Do Wykonania (Backlog)
-### MVP (bieżąca realizacja)
-- [ ] Szkielet Gradle + Compose + Hilt + Navigation + Material 3 motyw
-- [ ] Room + seed JSON (~30 ćwiczeń, 3 gotowe plany) + Biblioteka i Szczegóły ćwiczenia (placeholdery)
-- [ ] Onboarding/profil (waga obecna/docelowa, wzrost, talia, test sprawności) + Pomiary + Postępy (wykresy)
-- [ ] Plany + Kalendarz tygodniowy + ekran Dziś
-- [ ] Tryb treningu (krok po kroku, timer pracy/przerwy, TTS PL, `keepScreenOn`, RPE) + `ProgressionEngine` + rekordy + testy jednostkowe
-- [ ] Przypomnienia (WorkManager, `POST_NOTIFICATIONS`) + ankieta samopoczucia → lżejszy trening (70% objętości)
-- [ ] Generowanie grafik AI (2 klatki A/B na ćwiczenie, jednolity styl postaci) partiami
-- [ ] Podpięcie zdalnego repozytorium GitHub i `git push`
+### Dokończenie MVP
+- [x] Szkielet Gradle + Compose + Hilt + Navigation + Material 3 motyw
+- [x] Room + seed JSON (32 ćwiczenia, 3 gotowe plany) + Biblioteka i Szczegóły ćwiczenia
+- [x] Onboarding/profil (waga obecna/docelowa, wzrost, talia, test sprawności) + Pomiary + Postępy (wykresy)
+- [x] Plany + Kalendarz tygodniowy + ekran Dziś
+- [x] Tryb treningu (timer, przerwy, TTS PL, `keepScreenOn`, RPE) + `ProgressionEngine` + rekordy + testy jednostkowe (9/9)
+- [x] Przypomnienia (WorkManager, `POST_NOTIFICATIONS`) + ankieta samopoczucia (tryb 70%)
+- [ ] Uzupełnienie ilustracji AI dla pozostałych 27 ćwiczeń (po resecie limitu generatora; `ex_jumping_jacks_a` już zapisane w artefaktach sesji; kolejne: `ex_glute_bridge`, `ex_jumping_jacks_b`, `ex_lunge`, `ex_mountain_climbers`, `ex_dead_bug`, `ex_side_plank`, `ex_bird_dog`, `ex_superman`, `ex_crunch`, `ex_a6w_1..6`, pozostałe rozciągania)
+- [ ] Weryfikacja UI na emulatorze `Pixel_8` / telefonie fizycznym + zrzuty ekranu
+- [ ] Podpięcie zdalnego repozytorium GitHub (`git remote add origin ...`) i `git push`
+- [ ] Usunięcie starego katalogu `d:\ANTYGRAVITY_PROJECTS\Apka do cwiczeń` po otwarciu `D:\ANTYGRAVITY_PROJECTS\FitDom` w Antigravity IDE
 
 ### Kolejne etapy (po MVP)
 - [ ] Zdjęcia sylwetki „przed i po” (prywatny zapis lokalny w katalogu aplikacji + porównanie obok siebie)
