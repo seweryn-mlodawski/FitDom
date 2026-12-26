@@ -1,0 +1,331 @@
+[
+  {
+    "id": "start_8w",
+    "name": "Start: kondycja + brzuch (8 tyg.)",
+    "subtitle": "3× obwód kalisteniczny + 2× rozciąganie w tygodniu",
+    "description": "Główny plan dla początkujących. Łączy ćwiczenia ogólnorozwojowe bez sprzętu, wzmocnienie brzucha i lekkie cardio, aby poprawić kondycję i wspomóc redukcję oponki (wraz z rozsądnym deficytem kalorycznym).",
+    "weeks": 8,
+    "difficulty": 1,
+    "goalTag": "KONDYCJA",
+    "days": [
+      {
+        "dayOfWeek": 1,
+        "title": "Obwód A — Całe ciało",
+        "isRest": false,
+        "estimatedMinutes": 20,
+        "exercises": [
+          { "exerciseId": "jumping_jacks", "sets": 2, "reps": 0, "durationSec": 30, "restSec": 20 },
+          { "exerciseId": "squat", "sets": 3, "reps": 12, "durationSec": 0, "restSec": 35 },
+          { "exerciseId": "pushup_knee", "sets": 3, "reps": 8, "durationSec": 0, "restSec": 40 },
+          { "exerciseId": "glute_bridge", "sets": 3, "reps": 12, "durationSec": 0, "restSec": 30 },
+          { "exerciseId": "plank", "sets": 2, "reps": 0, "durationSec": 25, "restSec": 35 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 30, "restSec": 15 },
+          { "exerciseId": "stretch_child", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 2,
+        "title": "Rozciąganie i mobilność",
+        "isRest": false,
+        "estimatedMinutes": 12,
+        "exercises": [
+          { "exerciseId": "stretch_cat_cow", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 15 },
+          { "exerciseId": "stretch_hip_flexor", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 15 },
+          { "exerciseId": "stretch_hamstring", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 15 },
+          { "exerciseId": "stretch_chest", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 15 },
+          { "exerciseId": "stretch_shoulder", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 15 },
+          { "exerciseId": "stretch_child", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 3,
+        "title": "Obwód B — Kondycja i brzuch",
+        "isRest": false,
+        "estimatedMinutes": 22,
+        "exercises": [
+          { "exerciseId": "high_knees", "sets": 2, "reps": 0, "durationSec": 25, "restSec": 25 },
+          { "exerciseId": "lunge", "sets": 2, "reps": 10, "durationSec": 0, "restSec": 35 },
+          { "exerciseId": "mountain_climbers", "sets": 3, "reps": 0, "durationSec": 25, "restSec": 35 },
+          { "exerciseId": "dead_bug", "sets": 3, "reps": 10, "durationSec": 0, "restSec": 30 },
+          { "exerciseId": "side_plank", "sets": 2, "reps": 0, "durationSec": 20, "restSec": 30 },
+          { "exerciseId": "superman", "sets": 2, "reps": 10, "durationSec": 0, "restSec": 30 },
+          { "exerciseId": "stretch_quad", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 4,
+        "title": "Rozciąganie pośrodku tygodnia",
+        "isRest": false,
+        "estimatedMinutes": 10,
+        "exercises": [
+          { "exerciseId": "stretch_cat_cow", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 15 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 15 },
+          { "exerciseId": "stretch_hip_flexor", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 15 },
+          { "exerciseId": "stretch_chest", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 15 },
+          { "exerciseId": "stretch_child", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 5,
+        "title": "Obwód C — Siła i stabilizacja",
+        "isRest": false,
+        "estimatedMinutes": 24,
+        "exercises": [
+          { "exerciseId": "jumping_jacks", "sets": 2, "reps": 0, "durationSec": 30, "restSec": 20 },
+          { "exerciseId": "pushup_knee", "sets": 3, "reps": 9, "durationSec": 0, "restSec": 40 },
+          { "exerciseId": "squat", "sets": 3, "reps": 14, "durationSec": 0, "restSec": 35 },
+          { "exerciseId": "bird_dog", "sets": 2, "reps": 10, "durationSec": 0, "restSec": 30 },
+          { "exerciseId": "crunch", "sets": 3, "reps": 12, "durationSec": 0, "restSec": 30 },
+          { "exerciseId": "plank", "sets": 2, "reps": 0, "durationSec": 30, "restSec": 35 },
+          { "exerciseId": "stretch_hamstring", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 15 },
+          { "exerciseId": "stretch_child", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 6,
+        "title": "Odpoczynek / spacer",
+        "isRest": true,
+        "estimatedMinutes": 0,
+        "exercises": []
+      },
+      {
+        "dayOfWeek": 7,
+        "title": "Regeneracja",
+        "isRest": true,
+        "estimatedMinutes": 0,
+        "exercises": []
+      }
+    ]
+  },
+  {
+    "id": "a6w_42",
+    "name": "Aerobiczna 6 Weidera (opcja)",
+    "subtitle": "Moduł wzmacniający brzuch — 42 dni",
+    "description": "Opcjonalny zestaw 6 ćwiczeń na mięśnie brzucha. Uwaga: samo A6W nie spala tkanki tłuszczowej z brzucha — traktuj je jako dodatek do ruchu i zbilansowanej diety. W niedzielę warto zrobić rozciąganie.",
+    "weeks": 6,
+    "difficulty": 2,
+    "goalTag": "A6W",
+    "days": [
+      {
+        "dayOfWeek": 1,
+        "title": "A6W — dzień treningowy",
+        "isRest": false,
+        "estimatedMinutes": 12,
+        "exercises": [
+          { "exerciseId": "a6w_1", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_2", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_3", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_4", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_5", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_6", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 2,
+        "title": "A6W — dzień treningowy",
+        "isRest": false,
+        "estimatedMinutes": 12,
+        "exercises": [
+          { "exerciseId": "a6w_1", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_2", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_3", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_4", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_5", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_6", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 3,
+        "title": "A6W — dzień treningowy",
+        "isRest": false,
+        "estimatedMinutes": 12,
+        "exercises": [
+          { "exerciseId": "a6w_1", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_2", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_3", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_4", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_5", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_6", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 4,
+        "title": "A6W — dzień treningowy",
+        "isRest": false,
+        "estimatedMinutes": 12,
+        "exercises": [
+          { "exerciseId": "a6w_1", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_2", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_3", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_4", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_5", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_6", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 5,
+        "title": "A6W — dzień treningowy",
+        "isRest": false,
+        "estimatedMinutes": 12,
+        "exercises": [
+          { "exerciseId": "a6w_1", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_2", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_3", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_4", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_5", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_6", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 6,
+        "title": "A6W — dzień treningowy",
+        "isRest": false,
+        "estimatedMinutes": 12,
+        "exercises": [
+          { "exerciseId": "a6w_1", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_2", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_3", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_4", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_5", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "a6w_6", "sets": 1, "reps": 6, "durationSec": 0, "restSec": 20 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 7,
+        "title": "Odpoczynek / rozciąganie pleców",
+        "isRest": true,
+        "estimatedMinutes": 0,
+        "exercises": []
+      }
+    ]
+  },
+  {
+    "id": "stretch_daily_10",
+    "name": "Rozciąganie 10 min codziennie",
+    "subtitle": "Lepsza ruchomość i ulga dla pleców",
+    "description": "Krótka, łagodna rutyna idealna na start dnia lub po pracy przy komputerze. Bez potu i bez zadyszki.",
+    "weeks": 4,
+    "difficulty": 1,
+    "goalTag": "ROZCIAGANIE",
+    "days": [
+      {
+        "dayOfWeek": 1,
+        "title": "Rozciąganie całego ciała",
+        "isRest": false,
+        "estimatedMinutes": 10,
+        "exercises": [
+          { "exerciseId": "stretch_cat_cow", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_hip_flexor", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_hamstring", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_quad", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 10 },
+          { "exerciseId": "stretch_chest", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_shoulder", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_child", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 2,
+        "title": "Rozciąganie całego ciała",
+        "isRest": false,
+        "estimatedMinutes": 10,
+        "exercises": [
+          { "exerciseId": "stretch_cat_cow", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_hip_flexor", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_hamstring", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_quad", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 10 },
+          { "exerciseId": "stretch_chest", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_shoulder", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_child", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 3,
+        "title": "Rozciąganie całego ciała",
+        "isRest": false,
+        "estimatedMinutes": 10,
+        "exercises": [
+          { "exerciseId": "stretch_cat_cow", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_hip_flexor", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_hamstring", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_quad", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 10 },
+          { "exerciseId": "stretch_chest", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_shoulder", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_child", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 4,
+        "title": "Rozciąganie całego ciała",
+        "isRest": false,
+        "estimatedMinutes": 10,
+        "exercises": [
+          { "exerciseId": "stretch_cat_cow", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_hip_flexor", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_hamstring", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_quad", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 10 },
+          { "exerciseId": "stretch_chest", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_shoulder", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_child", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 5,
+        "title": "Rozciąganie całego ciała",
+        "isRest": false,
+        "estimatedMinutes": 10,
+        "exercises": [
+          { "exerciseId": "stretch_cat_cow", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_hip_flexor", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_hamstring", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_quad", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 10 },
+          { "exerciseId": "stretch_chest", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_shoulder", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_child", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 6,
+        "title": "Rozciąganie całego ciała",
+        "isRest": false,
+        "estimatedMinutes": 10,
+        "exercises": [
+          { "exerciseId": "stretch_cat_cow", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_hip_flexor", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_hamstring", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_quad", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 10 },
+          { "exerciseId": "stretch_chest", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_shoulder", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_child", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 0 }
+        ]
+      },
+      {
+        "dayOfWeek": 7,
+        "title": "Rozciąganie całego ciała",
+        "isRest": false,
+        "estimatedMinutes": 10,
+        "exercises": [
+          { "exerciseId": "stretch_cat_cow", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_cobra", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_hip_flexor", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_hamstring", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 10 },
+          { "exerciseId": "stretch_quad", "sets": 1, "reps": 0, "durationSec": 40, "restSec": 10 },
+          { "exerciseId": "stretch_chest", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_shoulder", "sets": 1, "reps": 0, "durationSec": 35, "restSec": 10 },
+          { "exerciseId": "stretch_child", "sets": 1, "reps": 0, "durationSec": 45, "restSec": 0 }
+        ]
+      }
+    ]
+  }
+]
