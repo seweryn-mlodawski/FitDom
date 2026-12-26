@@ -20,7 +20,7 @@ Natywna aplikacja Android (Kotlin + Jetpack Compose) do ćwiczeń w domu bez spr
 - **Grafiki ćwiczeń:** `res/drawable-nodpi/ex_<id>_a.webp` / `_b.webp` (2 klatki start/koniec, crossfade co ~1 s) z bezpiecznym fallbackiem na rysowany placeholder, gdy plik jeszcze nie istnieje.
 - **Lokalizacja projektu:** `D:\ANTYGRAVITY_PROJECTS\FitDom` (przeniesiony z `Apka do cwiczeń` z powodu znaku nie-ASCII `ń` blokującego AGP).
 - **Środowisko deweloperskie:** Windows, Google Antigravity IDE, Android SDK w `%LOCALAPPDATA%\Android\Sdk`, JDK/JBR z Android Studio (`C:\Program Files\Android\Android Studio\jbr`).
-- **Wersjonowanie:** Git (docelowo GitHub — repozytorium do podpięcia po utworzeniu przez użytkownika).
+- **Wersjonowanie:** Git + GitHub (`seweryn-mlodawski/FitDom`, `https://github.com/seweryn-mlodawski/FitDom`).
 
 ### Struktura pakietów (`pl.sewer.cwiczenia`)
 - `data/db` — encje Room (`Exercise`, `WorkoutPlan`, `PlanDay`, `PlanDayExercise`, `WorkoutSession`, `SessionSet`, `BodyMeasurement`, `PersonalRecord`, `FitnessTest`), DAO, baza danych.

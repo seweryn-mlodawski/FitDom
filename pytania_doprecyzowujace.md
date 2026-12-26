@@ -1,21 +1,17 @@
-# Pytania doprecyzowujące (otwarte kwestie projektowe)
-
-Poniższe punkty nie blokują budowy MVP — zostały przyjęte wartości robocze, które łatwo zmienić w dowolnym momencie:
+# Pytania doprecyzowujace (otwarte kwestie projektowe)
 
 1. **Docelowa nazwa aplikacji**
-   - Roboczo: `FitDom` (pakiet `pl.sewer.cwiczenia`).
-   - Jeśli wolisz inną nazwę i ikonę, daj znać przed publikacją / instalacją finalnej wersji.
+   - Roboczo: `FitDom` (pakiet `pl.sewer.cwiczenia`). Jeśli wolisz inną nazwę, daj znać przed finalną wersją.
 
 2. **Styl postaci w ilustracjach AI**
-   - Propozycja startowa: minimalistyczna, płaska ilustracja wektorowa na jasnym neutralnym tle, ta sama jedna sylwetka (neutralny strój sportowy, wyraźne kończyny i kierunek ruchu) dla obu klatek A/B i wszystkich ćwiczeń.
-   - Daj znać, czy wolisz postać męską / żeńską / neutralną oraz konkretną kolorystykę akcentów (np. granat + limonka, czerń + pomarańcz, zieleń + szarość).
+   - Zatwierdzony: minimalistyczna płaska ilustracja wektorowa na jasnym tle `#F4F7F5`, jedna postać w limonkowej koszulce (`#5DC23E`) i ciemnoszarych spodenkach (`#2A3531`), spójna z `ex_pushup_knee` i `ex_squat`.
 
-3. **Waga docelowa i preferowane tempo redukcji**
-   - W aplikacji ustawiasz wagę obecną, docelową, wzrost i obwód talii podczas pierwszego uruchomienia (Onboarding).
-   - Bezpieczne tempo redukcji to zazwyczaj ~0,3–0,5 kg/tydzień — możemy dodać wskaźnik, czy wyznaczony cel nie jest zbyt agresywny.
+3. **Waga docelowa i wskaźnik bezpiecznego tempa redukcji — ZATWIERDZONE**
+   - Wdrożono w `GoalForecast`: aplikacja ocenia tempo redukcji (bezpieczne ok. `0,3–0,5 kg/tydz.`, ostrzeżenie przy zbyt agresywnym tempie `> 0,8 kg/tydz.`).
 
-4. **Godziny przypomnień i dni treningowe**
-   - Czy wolisz domyślnie np. pon/śr/pt + rozciąganie wt/czw o 18:00, czy inne dni/godziny? (W ustawieniach aplikacji zawsze można to zmienić).
+4. **Godziny przypomnień i dni treningowe (rekomendacja trenera) — ZATWIERDZONE**
+   - **Dni:** Poniedziałek / Środa / Piątek (obwody siłowo-kondycyjne z 48 h przerwą na regenerację) + Wtorek / Czwartek (rozciąganie i mobilność) + Sobota / Niedziela (regeneracja / spacer).
+   - **Optymalna godzina:** **18:00** (późne popołudnie: najwyższa temperatura ciała i wydolność mięśniowa, rozgrzane stawy po dniu oraz bezpieczne ≥3 h przed snem). Wskazówka dodana w Profilu.
 
-5. **Repozytorium GitHub**
-   - Proszę utwórz puste repozytorium na GitHub (np. `seweryn-mlodawski/Apka_do_cwiczen`) i podaj jego URL, abym mógł podpiąć `origin` i wypchnąć commity.
+5. **Repozytorium GitHub — UTWORZONE**
+   - `https://github.com/seweryn-mlodawski/FitDom` (podpięte jako `origin`, branch `master`).

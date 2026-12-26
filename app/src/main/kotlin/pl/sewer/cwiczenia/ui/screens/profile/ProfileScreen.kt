@@ -207,12 +207,19 @@ fun ProfileScreen(
                                 } else {
                                     viewModel.setReminder(false, h, m)
                                 }
-                            }
+                            },
+                            contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 10.dp, vertical = 6.dp),
+                            modifier = Modifier.weight(1f)
                         ) {
-                            Text(String.format("%02d:%02d", h, m))
+                            Text(String.format("%02d:%02d", h, m), maxLines = 1)
                         }
                     }
                 }
+                Text(
+                    text = "Wskazówka trenera: 18:00 to optymalna pora na trening (rozgrzane ciało, szczyt wydolności i min. 3 h przerwy przed snem). Układ Pn/Śr/Pt + rozciąganie Wt/Cz daje 48 h na bezpieczną regenerację.",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
             }
         }
 

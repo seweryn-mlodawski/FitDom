@@ -177,10 +177,16 @@ object GoalForecast {
         val daysRemaining = ceil(kotlin.math.abs(diffToTarget / slopePerDay)).toInt().coerceAtMost(730)
         val weeksRemaining = (daysRemaining / 7.0).roundToInt().coerceAtLeast(1)
         val rateText = String.format(java.util.Locale.forLanguageTag("pl"), "%.2f", weeklyChange)
+        val paceAssessment = when {
+            diffToTarget > 0 && weeklyChange < -0.8 -> "Uwaga: tempo jest dość szybkie — dla zdrowia i utrzymania mięśni celuj w 0,3–0,5 kg/tydz."
+            diffToTarget > 0 && weeklyChange in -0.65..-0.2 -> "Zdrowe, bezpieczne tempo redukcji."
+            diffToTarget > 0 -> "Łagodne, bezpieczne tempo."
+            else -> ""
+        }
         return GoalForecastResult(
             weeklyChangeKg = weeklyChange,
             estimatedDaysToGoal = daysRemaining,
-            message = "Tempo: $rateText kg/tydz. • Szacowany czas do celu: ok. $weeksRemaining tyg."
+            message = "Tempo: $rateText kg/tydz. • Szacowany czas do celu: ok. $weeksRemaining tyg.${if (paceAssessment.isNotEmpty()) "\n$paceAssessment" else ""}"
         )
     }
 
