@@ -72,14 +72,15 @@ fun ExerciseAnimationView(
     }
 
     val accent = categoryColor(category)
-    val bg = accent.copy(alpha = 0.14f)
+    val hasAiImages = resA != 0 && resB != 0
+    val bg = if (hasAiImages) Color(0xFFF4F7F5) else accent.copy(alpha = 0.14f)
 
     Box(
         modifier = modifier
             .clip(RoundedCornerShape(20.dp))
             .background(bg)
     ) {
-        if (resA != 0 && resB != 0) {
+        if (hasAiImages) {
             Crossfade(
                 targetState = showFrameB,
                 animationSpec = tween(durationMillis = 380),
@@ -88,7 +89,7 @@ fun ExerciseAnimationView(
                 Image(
                     painter = painterResource(id = if (isB) resB else resA),
                     contentDescription = exerciseName,
-                    contentScale = ContentScale.Crop,
+                    contentScale = ContentScale.Fit,
                     modifier = Modifier.fillMaxSize()
                 )
             }
