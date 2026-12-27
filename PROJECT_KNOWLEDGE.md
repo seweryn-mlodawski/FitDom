@@ -38,6 +38,17 @@ Natywna aplikacja Android (Kotlin + Jetpack Compose) do ćwiczeń w domu bez spr
 
 ## Historia Zmian & „Walka z materią”
 
+### [2026-12-27] Przekazanie / Kontynuacja na drugim komputerze + 11 par ilustracji AI
+- **Utworzono repozytorium GitHub:** `https://github.com/seweryn-mlodawski/FitDom` (branch `master`, podpięte jako `origin`).
+- **Ustalenia z użytkownikiem (`pytania_doprecyzowujace.md`):**
+  - Dodano w `GoalForecast` ocenę bezpiecznego tempa redukcji (`0,2–0,65 kg/tydz.` jako zdrowe tempo, ostrzeżenie przy `> 0,8 kg/tydz.`).
+  - Dodano wskazówkę trenerską w `ProfileScreen`: optymalny układ dni **Pn/Śr/Pt** (obwody z 48 h regeneracją) + **Wt/Cz** (rozciąganie) oraz godzina **18:00**; poprawiono zawijanie przycisku `20:00`.
+- **Ilustracje AI (stan bieżący — 11 z 32 ćwiczeń gotowych, 22 pliki `.jpg` w `app/src/main/res/drawable-nodpi/`):**
+  - **Gotowe pary (`a` + `b`):** `squat`, `pushup_knee`, `plank`, `stretch_cat_cow`, `stretch_cobra`, `jumping_jacks`, `pushup_wall`, `pushup_classic`, `glute_bridge`, `lunge`, `side_plank`.
+  - **Pozostałe 21 ćwiczeń (42 obrazy do wygenerowania po resecie limitu HTTP 429 — reset ok. 15:20 czasu PL):**
+    `mountain_climbers`, `high_knees`, `burpee_step`, `superman`, `dead_bug`, `bird_dog`, `leg_raise`, `crunch`, `bicycle_crunch`, `a6w_1`, `a6w_2`, `a6w_3`, `a6w_4`, `a6w_5`, `a6w_6`, `stretch_child`, `stretch_hamstring`, `stretch_quad`, `stretch_hip_flexor`, `stretch_chest`, `stretch_shoulder`.
+  - **Wytyczne stylu dla kolejnego agenta:** używać `ex_pushup_knee_a.jpg` i `ex_squat_a.jpg` jako referencji w `image-generator` (ta sama postać: limonkowa koszulka `#5DC23E`, ciemnoszare spodenki `#2A3531`, tło `#F4F7F5`, cienka linia podłogi, 1:1, zero tekstu; wklejać do `drawable-nodpi` tylko kompletne pary `A`+`B`; wysyłać paczkami po 2–3 ćwiczenia, bo przy większych paczkach serwer zwraca czasem `503`).
+
 ### [2026-12-26] Budowa pełnego MVP FitDom + pierwsze ilustracje AI (Etapy 1–8)
 - Ustalono wymagania i decyzje z użytkownikiem (grafiki AI 2-klatkowe, poziom początkujący, MVP + lista dodatków, organizacja wzorowana na `Radio_Dell`).
 - Sprawdzono środowisko: Android SDK (`android-36`, `android-36.1`, build-tools `36.0.0`/`36.1.0`/`37.0.0`), JBR Android Studio (OpenJDK 21.0.10), emulator `Pixel_8`.
@@ -72,10 +83,9 @@ Natywna aplikacja Android (Kotlin + Jetpack Compose) do ćwiczeń w domu bez spr
 - [x] Plany + Kalendarz tygodniowy + ekran Dziś
 - [x] Tryb treningu (timer, przerwy, TTS PL, `keepScreenOn`, RPE) + `ProgressionEngine` + rekordy + testy jednostkowe (9/9)
 - [x] Przypomnienia (WorkManager, `POST_NOTIFICATIONS`) + ankieta samopoczucia (tryb 70%)
-- [ ] Uzupełnienie ilustracji AI dla pozostałych 27 ćwiczeń (po resecie limitu generatora; `ex_jumping_jacks_a` już zapisane w artefaktach sesji; kolejne: `ex_glute_bridge`, `ex_jumping_jacks_b`, `ex_lunge`, `ex_mountain_climbers`, `ex_dead_bug`, `ex_side_plank`, `ex_bird_dog`, `ex_superman`, `ex_crunch`, `ex_a6w_1..6`, pozostałe rozciągania)
-- [ ] Weryfikacja UI na emulatorze `Pixel_8` / telefonie fizycznym + zrzuty ekranu
-- [ ] Podpięcie zdalnego repozytorium GitHub (`git remote add origin ...`) i `git push`
-- [ ] Usunięcie starego katalogu `d:\ANTYGRAVITY_PROJECTS\Apka do cwiczeń` po otwarciu `D:\ANTYGRAVITY_PROJECTS\FitDom` w Antigravity IDE
+- [ ] Uzupełnienie ilustracji AI dla pozostałych 21 ćwiczeń (42 obrazy: `mountain_climbers`, `high_knees`, `burpee_step`, `superman`, `dead_bug`, `bird_dog`, `leg_raise`, `crunch`, `bicycle_crunch`, `a6w_1..6`, `stretch_child`, `stretch_hamstring`, `stretch_quad`, `stretch_hip_flexor`, `stretch_chest`, `stretch_shoulder`) — po resecie limitu `gemini-nano-banana-3`
+- [x] Utworzenie repozytorium GitHub (`https://github.com/seweryn-mlodawski/FitDom`) i `git push`
+- [ ] Zamknięcie/usunięcie starego katalogu `d:\ANTYGRAVITY_PROJECTS\Apka do cwiczeń` po przełączeniu IDE na `D:\ANTYGRAVITY_PROJECTS\FitDom`
 
 ### Kolejne etapy (po MVP)
 - [ ] Zdjęcia sylwetki „przed i po” (prywatny zapis lokalny w katalogu aplikacji + porównanie obok siebie)
