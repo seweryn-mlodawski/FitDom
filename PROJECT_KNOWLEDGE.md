@@ -43,10 +43,10 @@ Natywna aplikacja Android (Kotlin + Jetpack Compose) do ćwiczeń w domu bez spr
 - **Ustalenia z użytkownikiem (`pytania_doprecyzowujace.md`):**
   - Dodano w `GoalForecast` ocenę bezpiecznego tempa redukcji (`0,2–0,65 kg/tydz.` jako zdrowe tempo, ostrzeżenie przy `> 0,8 kg/tydz.`).
   - Dodano wskazówkę trenerską w `ProfileScreen`: optymalny układ dni **Pn/Śr/Pt** (obwody z 48 h regeneracją) + **Wt/Cz** (rozciąganie) oraz godzina **18:00**; poprawiono zawijanie przycisku `20:00`.
-- **Ilustracje AI (stan bieżący — 16 z 32 ćwiczeń gotowych, 32 pliki `.jpg` w `app/src/main/res/drawable-nodpi/`):**
-  - **Gotowe pary (`a` + `b`):** `squat`, `pushup_knee`, `plank`, `stretch_cat_cow`, `stretch_cobra`, `jumping_jacks`, `pushup_wall`, `pushup_classic`, `glute_bridge`, `lunge`, `side_plank`, `mountain_climbers`, `high_knees`, `burpee_step`, `superman`, `dead_bug`.
-  - **Pozostałe 16 ćwiczeń (32 obrazy do wygenerowania po resecie limitu HTTP 429 — reset ok. 20:22 czasu PL):**
-    `bird_dog`, `leg_raise`, `crunch`, `bicycle_crunch`, `a6w_1`, `a6w_2`, `a6w_3`, `a6w_4`, `a6w_5`, `a6w_6`, `stretch_child`, `stretch_hamstring`, `stretch_quad`, `stretch_hip_flexor`, `stretch_chest`, `stretch_shoulder`.
+- **Ilustracje AI (stan bieżący — 19 z 32 ćwiczeń gotowych, 38 plików `.jpg` w `app/src/main/res/drawable-nodpi/`):**
+  - **Gotowe pary (`a` + `b`):** `squat`, `pushup_knee`, `plank`, `stretch_cat_cow`, `stretch_cobra`, `jumping_jacks`, `pushup_wall`, `pushup_classic`, `glute_bridge`, `lunge`, `side_plank`, `mountain_climbers`, `high_knees`, `burpee_step`, `superman`, `dead_bug`, `bird_dog`, `leg_raise`, `crunch`.
+  - **Pozostałe 13 ćwiczeń (26 obrazów do wygenerowania po resecie limitu HTTP 429 — reset za ok. 4h 51m od 20:30 PL, tj. ~01:22 czasu PL):**
+    `bicycle_crunch` (klatka B gotowa w artefaktach sesji: `ex_bicycle_crunch_b_1798399795230.jpg`, do dogenerowania neutralna klatka A), `a6w_1`, `a6w_2`, `a6w_3`, `a6w_4`, `a6w_5`, `a6w_6`, `stretch_child`, `stretch_hamstring`, `stretch_quad`, `stretch_hip_flexor`, `stretch_chest`, `stretch_shoulder`.
   - **Wytyczne stylu dla kolejnego agenta:** używać `ex_pushup_knee_a.jpg` i `ex_squat_a.jpg` jako referencji w `image-generator` (ta sama postać: limonkowa koszulka `#5DC23E`, ciemnoszare spodenki `#2A3531`, tło `#F4F7F5`, cienka linia podłogi, 1:1, zero tekstu; wklejać do `drawable-nodpi` tylko kompletne pary `A`+`B`; generować pojedynczo po 1 ćwiczeniu na raz, bo równoległe wywołania na `gemini-nano-banana-3` często zwracają `503`).
 
 ### [2026-12-26] Budowa pełnego MVP FitDom + pierwsze ilustracje AI (Etapy 1–8)
@@ -83,7 +83,7 @@ Natywna aplikacja Android (Kotlin + Jetpack Compose) do ćwiczeń w domu bez spr
 - [x] Plany + Kalendarz tygodniowy + ekran Dziś
 - [x] Tryb treningu (timer, przerwy, TTS PL, `keepScreenOn`, RPE) + `ProgressionEngine` + rekordy + testy jednostkowe (9/9)
 - [x] Przypomnienia (WorkManager, `POST_NOTIFICATIONS`) + ankieta samopoczucia (tryb 70%)
-- [ ] Uzupełnienie ilustracji AI dla pozostałych 16 ćwiczeń (32 obrazy: `bird_dog`, `leg_raise`, `crunch`, `bicycle_crunch`, `a6w_1..6`, `stretch_child`, `stretch_hamstring`, `stretch_quad`, `stretch_hip_flexor`, `stretch_chest`, `stretch_shoulder`) — po resecie limitu `gemini-nano-banana-3` (ok. 20:22 czasu PL)
+- [ ] Uzupełnienie ilustracji AI dla pozostałych 13 ćwiczeń (`bicycle_crunch`, `a6w_1..6`, `stretch_child`, `stretch_hamstring`, `stretch_quad`, `stretch_hip_flexor`, `stretch_chest`, `stretch_shoulder`) — po resecie limitu `gemini-nano-banana-3` (~01:22 czasu PL)
 - [x] Utworzenie repozytorium GitHub (`https://github.com/seweryn-mlodawski/FitDom`) i `git push`
 - [ ] Zamknięcie/usunięcie starego katalogu `d:\ANTYGRAVITY_PROJECTS\Apka do cwiczeń` po przełączeniu IDE na `D:\ANTYGRAVITY_PROJECTS\FitDom`
 
