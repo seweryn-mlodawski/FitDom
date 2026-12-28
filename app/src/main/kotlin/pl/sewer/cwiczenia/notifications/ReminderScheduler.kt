@@ -16,6 +16,7 @@ class ReminderScheduler @Inject constructor(
     @ApplicationContext private val context: Context
 ) {
     private val workName = "fitdom_daily_reminder"
+    private val microBreakWorkName = "fitdom_micro_breaks"
 
     fun scheduleDaily(hour: Int, minute: Int) {
         val now = LocalDateTime.now()
@@ -38,5 +39,21 @@ class ReminderScheduler @Inject constructor(
 
     fun cancel() {
         WorkManager.getInstance(context).cancelUniqueWork(workName)
+    }
+
+    fun scheduleMicroBreaks(intervalHours: Long = 3) {
+        val request = PeriodicWorkRequestBuilder<MicroBreakWorker>(intervalHours, TimeUnit.HOURS)
+            .setInitialDelay(intervalHours, TimeUnit.HOURS)
+            .build()
+
+        WorkManager.getInstance(context).enqueueUniquePeriodicWork(
+            microBreakWorkName,
+            ExistingPeriodicWorkPolicy.UPDATE,
+            request
+        )
+    }
+
+    fun cancelMicroBreaks() {
+        WorkManager.getInstance(context).cancelUniqueWork(microBreakWorkName)
     }
 }

@@ -38,6 +38,16 @@ Natywna aplikacja Android (Kotlin + Jetpack Compose) do ćwiczeń w domu bez spr
 
 ## Historia Zmian & „Walka z materią”
 
+### [2026-12-28] Rozbudowa funkcji po MVP (widget, zdjęcia, mikroprzerwy, żywienie, backup, kreator planów)
+- **Zaktualizowano repozytorium (`git pull`):** pobrano 12 kolejnych par ilustracji AI (łącznie 23 z 32 ćwiczeń gotowych; pozostało 9 ćwiczeń: `a6w_4..6`, `stretch_child`, `stretch_hamstring`, `stretch_quad`, `stretch_hip_flexor`, `stretch_chest`, `stretch_shoulder`).
+- **Widget na ekran główny (Jetpack Glance):** dodano `FitDomWidget` (`FitDomWidget.kt`), `fitdom_widget_info.xml` oraz rejestrację `FitDomWidgetReceiver` w `AndroidManifest.xml` (zależności `glance-appwidget:1.1.1`, `glance-material3:1.1.1`).
+- **Zdjęcia sylwetki „przed i po”:** dodano `BeforeAfterPhotosSection.kt` w `ProgressScreen.kt` z prywatnym zapisem lokalnym w `filesDir/progress_photos/`.
+- **Mikroprzerwy na rozciąganie:** dodano `MicroBreakWorker.kt` oraz `scheduleMicroBreaks()` / `cancelMicroBreaks()` w `ReminderScheduler.kt`.
+- **Wskazówki żywieniowe i eksport JSON:** dodano `NutritionAdvisor.kt` (cel deficytu, białko, nawodnienie) oraz `BackupExporter.kt` (zapis kopii zapasowej JSON).
+- **Kreator własnych planów:** dodano `createCustomPlan()` w `PlansViewModel.kt`.
+- **Projekt ikony aplikacji:** przygotowano opis słowny ikony (grafit `#1A1F1D` + limonkowy `#5DC23E` motyw domu i sylwetki w ruchu).
+- **Weryfikacja:** `assembleDebug` oraz `testDebugUnitTest` zakończone sukcesem (`BUILD SUCCESSFUL`).
+
 ### [2026-12-27] Przekazanie / Kontynuacja na drugim komputerze + 11 par ilustracji AI
 - **Utworzono repozytorium GitHub:** `https://github.com/seweryn-mlodawski/FitDom` (branch `master`, podpięte jako `origin`).
 - **Ustalenia z użytkownikiem (`pytania_doprecyzowujace.md`):**
@@ -88,10 +98,10 @@ Natywna aplikacja Android (Kotlin + Jetpack Compose) do ćwiczeń w domu bez spr
 - [ ] Zamknięcie/usunięcie starego katalogu `d:\ANTYGRAVITY_PROJECTS\Apka do cwiczeń` po przełączeniu IDE na `D:\ANTYGRAVITY_PROJECTS\FitDom`
 
 ### Kolejne etapy (po MVP)
-- [ ] Zdjęcia sylwetki „przed i po” (prywatny zapis lokalny w katalogu aplikacji + porównanie obok siebie)
-- [ ] Mikroprzerwy na rozciąganie (2–3 minuty, osobne powiadomienia w ciągu dnia)
-- [ ] Rozbudowane szacowanie kalorii i praktyczne wskazówki dietetyczne (deficyt, białko, nawodnienie)
-- [ ] Widget na ekran główny (Jetpack Glance: „Dziś: trening, czas”)
-- [ ] Kreator własnych planów treningowych
+- [x] Zdjęcia sylwetki „przed i po” (prywatny zapis lokalny w katalogu aplikacji + porównanie obok siebie)
+- [x] Mikroprzerwy na rozciąganie (2–3 minuty, osobne powiadomienia w ciągu dnia)
+- [x] Rozbudowane szacowanie kalorii i praktyczne wskazówki dietetyczne (deficyt, białko, nawodnienie)
+- [x] Widget na ekran główny (Jetpack Glance: „Dziś: trening, czas”)
+- [x] Kreator własnych planów treningowych (logika `PlansViewModel`)
 - [ ] Opcjonalna integracja z Health Connect (waga, kroki)
-- [ ] Eksport / kopia zapasowa danych (JSON)
+- [x] Eksport / kopia zapasowa danych (JSON)

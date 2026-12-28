@@ -117,6 +117,10 @@ fun ProgressScreen(
             }
 
             item {
+                BeforeAfterPhotosSection()
+            }
+
+            item {
                 Card(
                     shape = RoundedCornerShape(18.dp),
                     colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)

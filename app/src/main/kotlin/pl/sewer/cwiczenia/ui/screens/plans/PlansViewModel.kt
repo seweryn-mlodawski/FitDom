@@ -72,4 +72,42 @@ class PlansViewModel @Inject constructor(
     fun selectDay(dayOfWeek: Int) {
         selectedDay.value = dayOfWeek
     }
+
+    fun createCustomPlan(name: String, daysPerWeek: Int = 3) {
+        val trimmed = name.trim()
+        if (trimmed.isEmpty()) return
+        viewModelScope.launch {
+            val planId = "custom_${System.currentTimeMillis()}"
+            planDao.insertPlan(
+                WorkoutPlanEntity(
+                    id = planId,
+                    name = trimmed,
+                    subtitle = "Plan własny ($daysPerWeek dni/tydz.)",
+                    description = "Własny plan treningowy ($daysPerWeek dni/tydz.)",
+                    weeks = 4,
+                    difficulty = 1,
+                    goalTag = "Kondycja"
+                )
+            )
+            val trainingDays = when (daysPerWeek) {
+                2 -> listOf(1, 4)
+                4 -> listOf(1, 2, 4, 5)
+                5 -> listOf(1, 2, 3, 4, 5)
+                else -> listOf(1, 3, 5)
+            }
+            for (dow in 1..7) {
+                val isRest = dow !in trainingDays
+                planDao.insertPlanDay(
+                    PlanDayEntity(
+                        planId = planId,
+                        dayOfWeek = dow,
+                        title = if (isRest) "Regeneracja" else "Trening własny",
+                        isRest = isRest,
+                        estimatedMinutes = if (isRest) 0 else 20
+                    )
+                )
+            }
+            prefs.setActivePlan(planId)
+        }
+    }
 }
